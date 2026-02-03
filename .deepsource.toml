@@ -1,0 +1,9 @@
+version = 1
+
+test_patterns = [
+  "**/*Test.java"
+]
+
+[[analyzers]]
+name = "java"
+enabled = true
